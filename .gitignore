@@ -1,0 +1,16 @@
+# Python 运行时依赖（用 requirements.txt 安装）
+vendor/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 录制回放数据可能包含个人屏幕操作内容
+macros/*
+!macros/.gitkeep
+
+# 本地临时文件
+.venv/
+.env
+*.log

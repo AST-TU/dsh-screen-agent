@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Screen agent",
+    "description": "Watches the screen through a live frame stream, reads UI elements, and drives mouse and keyboard so the agent can carry out a task on its own. Only one monitor is captured.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,20 @@
+# 安装前把下面三处占位符改成你自己的路径：
+#   C:\path\to\python.exe      -> 安装了 requirements.txt 的 Python 解释器
+#   C:\path\to\screen-agent    -> 本仓库的根目录
+# 也可以把 env 里的 PYTHONPATH 指向本仓库的 vendor 目录，直接使用随仓库附带的依赖。
+- insert:
+    - id: screen-agent
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: screen
+        transport: stdio
+        command: 'C:\path\to\python.exe'
+        args:
+          - 'C:\path\to\screen-agent\engine\server.py'
+        cwd: 'C:\path\to\screen-agent'
+        env:
+          PYTHONIOENCODING: 'utf-8'
+          SCREEN_AGENT_MONITOR: '1'
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 120000
+        failOnStartupError: true
